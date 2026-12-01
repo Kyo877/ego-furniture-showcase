@@ -1,80 +1,34 @@
-# 🛋️ E Go Furniture & Interior Design — Digital Catalog & Web Platform
+<div align="center">
+  <a href="https://egofurniture.ego-ykwong077.workers.dev/"><img src="assets/ego-cover.webp" width="100%" alt="藝可 E GO Furniture &amp; Interior Design · Johor Bahru。让家，回到生活本来的样子。"></a>
+  <br>
+  <a href="https://egofurniture.ego-ykwong077.workers.dev/"><img src="assets/nav-website.png" width="24%" alt="顾客官网"></a>
+  <a href="https://egofurniture.ego-ykwong077.workers.dev/portfolio"><img src="assets/nav-portfolio.png" width="24%" alt="原创设计"></a>
+  <a href="https://egofurniture.ego-ykwong077.workers.dev/portfolio/showroom"><img src="assets/nav-showroom.png" width="24%" alt="Showroom 实景"></a>
+  <a href="https://egofurniture.ego-ykwong077.workers.dev/services"><img src="assets/nav-services.png" width="24%" alt="设计与装修服务"></a>
+</div>
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Online-success?style=for-the-badge&logo=cloudflare)](https://egofurniture.ego-ykwong077.workers.dev/)
-[![Deployment](https://img.shields.io/badge/Hosted_on-Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare)](https://egofurniture.ego-ykwong077.workers.dev/)
-[![AI Assisted](https://img.shields.io/badge/Development-AI--Assisted-8A2BE2?style=for-the-badge&logo=sparkles)](#)
-[![Status](https://img.shields.io/badge/Source_Code-Private_Commercial-blue?style=for-the-badge&logo=github)](#)
+<h1 align="center">藝可 · E GO Furniture &amp; Interior Design</h1>
 
-> An AI-assisted commercial digital catalog, interior design portfolio, and quotation inquiry platform built for **E Go Furniture & Interior Design** (Kota Tinggi & Ulu Tiram, Johor). 
+<p align="center"><strong>Johor Bahru, Malaysia</strong><br>室内设计与全屋定制，从空间规划、材料选择，到工厂制作和现场安装。</p>
 
-🔗 **Live Website**: [https://egofurniture.ego-ykwong077.workers.dev/](https://egofurniture.ego-ykwong077.workers.dev/)  
-🔒 **Repository Notice**: *This repository serves as a public project showcase. The production source code, admin management system, and backend APIs are maintained in a private repository (`ego-website-production`) to protect commercial data and business logic.*
+## 原创设计
 
----
+[![两组 E GO 原创设计案例，暖栖 · 原木全屋与和境 · 暖木雅居](assets/design-portfolio.webp)](https://egofurniture.ego-ykwong077.workers.dev/portfolio)
 
-## 🌟 Project Overview
+从客厅、厨房到收纳，浏览不同风格的原创方案，为自己的空间找参考。
 
-**E Go Furniture & Interior Design** required a modern, fast, and accessible web platform to showcase their bespoke carpentry, interior renovation projects, and material catalogs to clients across Malaysia. 
+## Showroom
 
-Developed through an **AI-augmented engineering workflow**, this platform bridges the gap between browsing offline material sample books and online consultation—allowing customers to explore materials, switch seamlessly between three languages, and request quotations directly.
+[![E GO 的 Ulu Tiram 和 Kota Tinggi 两家 Showroom 门市](assets/showrooms.webp)](https://egofurniture.ego-ykwong077.workers.dev/portfolio/showroom)
 
----
+在官网查看 Showroom 实拍，了解真实空间里的柜体、材料与做工细节。
 
-## 🤖 AI-Assisted Development Workflow
+## 设计工具
 
-This project demonstrates how modern AI tools can be leveraged to accelerate full-stack commercial web delivery from concept to production:
+| 入口 | 可以做什么 |
+| --- | --- |
+| [产品 Catalog](https://egofurniture.ego-ykwong077.workers.dev/design-tools/catalog) | 浏览柜体、门型、五金与可选产品 |
+| [材料色卡](https://egofurniture.ego-ykwong077.workers.dev/design-tools/material-library) | 按分类和色号查看材料，并参考 PDF |
+| [上传户型与需求](https://egofurniture.ego-ykwong077.workers.dev/design-tools/upload-floor-plan) | 提供平面图和需求，为空间规划做准备 |
 
-- **Rapid UI/UX Prototyping & Code Generation**: Utilized AI to iterate on responsive layouts, modern CSS styling, and interactive catalog components.
-- **Admin System & Logic Implementation**: Collaborated with AI to architect the custom back-office admin panel, state management, and data handling routines.
-- **Trilingual Localization (i18n)**: Leveraged AI to assist in translating and standardizing industry-specific interior design & material terminology across **English**, **Chinese (中文)**, and **Bahasa Melayu**.
-- **Debugging & Edge Deployment**: Used AI-assisted troubleshooting to optimize script performance and streamline deployment onto Cloudflare Workers.
-
----
-
-## ✨ Key Features
-
-### 1. 🗂️ Interactive Material & Product Catalog
-Structured digital showcase covering core interior and furniture categories:
-- **Sintered Stone**
-- **Fluted Panels**
-- **Wallpaper**
-- **Curtains**
-- **Doors & Bespoke Carpentry**
-
-### 2. Trilingual Interface (i18n Support)
-- Full multi-language support tailored for the Malaysian market: **English**, **中文 (Chinese)**, and **Bahasa Melayu (Malay)**.
-- Dynamic language switching with unified terminology across product catalogs and UI components.
-
-### 3. Interior Design Inspiration & Portfolio
-- Curated gallery displaying residential and commercial interior design case studies, helping clients visualize real-world space applications.
-
-### 4. Custom Admin Panel (Protected Backend)
-- Dedicated back-office content management system allowing administrators to dynamically manage product listings, update material categories, upload imagery, and edit multilingual copy without touching code.
-
-### 5. Streamlined Inquiry & Quotation Flow
-- Integrated customer consultation and quotation request workflow for rapid client follow-ups across branches.
-
-### 6. Edge Performance & SEO Optimization
-- Deployed on **Cloudflare Workers** for ultra-low latency and global CDN edge caching.
-- Verified and indexed via **Google Search Console** with semantic HTML structure and localized metadata.
-
----
-
-## 🛠️ Tech Stack & Architecture
-
-- **Frontend**: HTML5, Modern Responsive CSS, Vanilla JavaScript
-- **Development Methodology**: AI-Assisted Software Engineering & Prompt-Driven Prototyping
-- **Localization**: Custom Trilingual State Management (`EN` / `ZH` / `MS`)
-- **Edge Hosting & Routing**: Cloudflare Workers
-- **Content Management**: Custom Admin Dashboard & Secure Backend API *(Private)*
-- **Search & Indexing**: Google Search Console Integration
-
-```text
-[ Client Browser (EN / ZH / MS) ]
-               │
-               ▼  HTTPS / Edge Caching
-[ Cloudflare Workers (egofurniture.ego-ykwong077.workers.dev) ]
-               │
-               ├─► Public View: Product Catalogs, Portfolios & Inquiry Routing
-               │
-               └─► Protected Route: Admin Panel & Content Management API (Private)
+<p align="center"><a href="https://egofurniture.ego-ykwong077.workers.dev/"><strong>打开 E GO 官网 ↗</strong></a><br>中文 · Bahasa Melayu · English</p>
