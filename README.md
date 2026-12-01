@@ -1,123 +1,133 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="E GO Interior — Spaces designed for real life. Architectural line-art project banner" />
-  <br />
-  <img src="assets/badges.svg" width="75%" alt="Web experience, interior design, HTML CSS JavaScript, Cloudflare, multilingual" />
-  <br />
-  <br />
-  <strong>Interior Design · Digital Craftsmanship · Human-Centred Experiences</strong>
-  <br />
-  <sub>Johor, Malaysia &nbsp; / &nbsp; A public-facing website and content-management project</sub>
-  <br /><br />
-  <a href="#01--project-overview">Overview</a> &nbsp;·&nbsp;
-  <a href="#02--my-design-philosophy">Design Philosophy</a> &nbsp;·&nbsp;
-  <a href="#03--the-experience">Experience</a> &nbsp;·&nbsp;
-  <a href="#04--technical-approach">Technology</a>
+<a href="https://egofurniture.ego-ykwong077.workers.dev/"><img src="assets/hero.jpg" width="100%" alt="E GO Furniture and Interior Design: cinematic concept artwork. Open the live website." /></a>
+
+**A premium digital experience for the way you live.**
+
+`INTERIOR DESIGN` &nbsp; `CUSTOM FURNITURE` &nbsp; `DIGITAL EXPERIENCE` &nbsp; `JOHOR, MALAYSIA`
+
+[**Enter the Live Website ↗**](https://egofurniture.ego-ykwong077.workers.dev/) &nbsp;·&nbsp; [**01 — The Website Experience**](#01--the-website-experience) &nbsp;·&nbsp; [**02 — My Design Philosophy**](#02--my-design-philosophy)
+
+<a href="#01--the-website-experience"><img src="assets/nav-website.jpg" width="49%" alt="Jump to the Website Experience" /></a> <a href="#02--my-design-philosophy"><img src="assets/nav-philosophy.jpg" width="49%" alt="Jump to My Design Philosophy" /></a>
 </div>
 
-<img src="assets/gold-divider.gif" width="100%" alt="" />
+<img src="assets/gold-shimmer.gif" width="100%" alt="Decorative animated gold divider" />
 
-## 01 / Project Overview
+## 01 / The Website Experience
 
-> **A home should feel like the people who live in it. A website should feel just as personal.**
+<img src="assets/chapter-01.jpg" width="100%" alt="Chapter 01: The Website Experience" />
 
-**E GO — Furniture & Interior Design** is a digital experience for exploring interior design, custom furniture and whole-home cabinetry in Johor, Malaysia. The platform brings together original design concepts, real showroom photographs, product catalogs, material selection and interactive design tools to help customers understand their options before starting a conversation with the design team.
+**E GO — Furniture & Interior Design** is a customer-facing digital platform for a Johor-based interior design and custom furniture business. It unites design inspiration, product discovery, material exploration, interactive tools and practical service information into a single journey. Instead of simply showcasing furniture, the website helps visitors imagine how a space could work for them, learn what is possible and move toward a real consultation.
 
-Rather than presenting a conventional gallery, the website is conceived as a guided journey: discover ideas, understand possibilities, refine preferences, and connect with a real designer.
+The experience is designed for English, Malay and Chinese-speaking visitors, with a consistent visual identity across the website.
 
-<div align="center">
-  <img src="assets/journey.svg" width="100%" alt="Customer journey: discover, explore, personalize, connect" />
-</div>
+### Explore the live website
 
-## 02 / My Design Philosophy
-
-### Designing for people, not just for screens.
-
-My design philosophy starts with a simple belief: **technology should make the experience of choosing and designing a home feel more natural, not more complicated.** I wanted the website to reflect the same care, precision and attention to detail that go into an interior space.
-
-I chose an understated luxury aesthetic — deep black, warm ivory and muted champagne gold — to create a calm, sophisticated atmosphere. Large serif headlines, generous spacing, subtle contrasts and a cinematic visual rhythm allow the design work to speak for itself. Motion is used to guide attention and create depth, rather than distract from the content.
-
-<img src="assets/palette.svg" width="100%" alt="E GO's actual source palette: obsidian, charcoal, warm ivory, champagne and stone" />
-
-| Principle | What it means in this project |
-| :--- | :--- |
-| **01 · Human first** | Understand daily routines, storage needs, style preferences and budgets before designing a space. |
-| **02 · Quiet luxury** | Use restraint, thoughtful typography and warm neutral tones to communicate quality without visual noise. |
-| **03 · Design with purpose** | Every interaction should help visitors discover, compare, understand or make a decision. |
-| **04 · Clarity through interaction** | Make floor planning, material exploration and style discovery approachable for non-designers. |
-| **05 · Honest presentation** | Clearly distinguish original concept renders from real showroom photographs. |
-| **06 · Built to evolve** | Keep content management separate from the customer experience, making future updates easier to maintain. |
-
-The goal is not merely to make a beautiful website. It is to create a digital extension of the design process: elegant in appearance, intuitive to explore, and grounded in the real needs of customers.
-
-<img src="assets/gold-divider.gif" width="100%" alt="" />
-
-## 03 / The Experience
+**Every feature card below is clickable.** Select a card or its text link to open the corresponding page on the live customer website.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><h3>01 &nbsp; Original Design Portfolio</h3><p>Explore original space concepts across kitchens, wardrobes, living rooms and whole-home interiors.</p></td>
-    <td width="50%" valign="top"><h3>02 &nbsp; Real Showroom Gallery</h3><p>Discover real spaces, cabinetry, finishes and workmanship separately from concept renders.</p></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/portfolio"><img src="assets/feature-01.jpg" width="100%" alt="01. Original Portfolio - Explore original design concepts and whole-home inspiration." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/portfolio">Original Portfolio ↗</a></strong><br/><sub>Explore original design concepts and whole-home inspiration.</sub></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/portfolio/showroom"><img src="assets/feature-02.jpg" width="100%" alt="02. Real Showroom - Discover actual showroom spaces, materials and craftsmanship." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/portfolio/showroom">Real Showroom ↗</a></strong><br/><sub>Discover actual showroom spaces, materials and craftsmanship.</sub></td>
   </tr>
   <tr>
-    <td valign="top"><h3>03 &nbsp; Before &amp; After</h3><p>Compare the original space and the proposed design through an interactive reveal.</p></td>
-    <td valign="top"><h3>04 &nbsp; Product Catalogs</h3><p>Explore cabinet systems, doors, hardware and furniture categories through structured listings and PDF catalogs.</p></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/services"><img src="assets/feature-03.jpg" width="100%" alt="03. Design Services - From space planning to custom fabrication and installation." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/services">Design Services ↗</a></strong><br/><sub>From space planning to custom fabrication and installation.</sub></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/catalog"><img src="assets/feature-04.jpg" width="100%" alt="04. Product Catalog - Browse cabinet systems, doors, hardware and product references." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/catalog">Product Catalog ↗</a></strong><br/><sub>Browse cabinet systems, doors, hardware and product references.</sub></td>
   </tr>
   <tr>
-    <td valign="top"><h3>05 &nbsp; Interactive Floor Planning</h3><p>Use layout templates to organize furniture, adjust dimensions and communicate a starting point for a design brief.</p></td>
-    <td valign="top"><h3>06 &nbsp; Material &amp; Colour Studio</h3><p>Explore finishes and assemble a personalised colour board for further discussion.</p></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/online-designer"><img src="assets/feature-05.jpg" width="100%" alt="05. Online Designer - Experiment with floor layouts and furniture placement." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/online-designer">Online Designer ↗</a></strong><br/><sub>Experiment with floor layouts and furniture placement.</sub></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/material-library"><img src="assets/feature-06.jpg" width="100%" alt="06. Material Library - Explore finishes, colour swatches and material references." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/material-library">Material Library ↗</a></strong><br/><sub>Explore finishes, colour swatches and material references.</sub></td>
   </tr>
   <tr>
-    <td valign="top"><h3>07 &nbsp; Interior Style Discovery</h3><p>A ten-question style quiz helps customers articulate preferences for colours, materials, storage and lighting.</p></td>
-    <td valign="top"><h3>08 &nbsp; Consultation &amp; Project Brief</h3><p>Organize a project brief, prepare floor plans and connect with the design team for the next step.</p></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/style-quiz"><img src="assets/feature-07.jpg" width="100%" alt="07. Style Discovery - Take a quiz to clarify personal interior preferences." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/style-quiz">Style Discovery ↗</a></strong><br/><sub>Take a quiz to clarify personal interior preferences.</sub></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/upload-floor-plan"><img src="assets/feature-08.jpg" width="100%" alt="08. Upload Floor Plan - Share plans and project requirements to begin the conversation." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/design-tools/upload-floor-plan">Upload Floor Plan ↗</a></strong><br/><sub>Share plans and project requirements to begin the conversation.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/process-and-pricing"><img src="assets/feature-09.jpg" width="100%" alt="09. Process &amp; Pricing - Understand the service journey and factors that affect cost." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/process-and-pricing">Process &amp; Pricing ↗</a></strong><br/><sub>Understand the service journey and factors that affect cost.</sub></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/contact/consultation"><img src="assets/feature-10.jpg" width="100%" alt="10. Book Consultation - Arrange a consultation or discuss a space with the team." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/contact/consultation">Book Consultation ↗</a></strong><br/><sub>Arrange a consultation or discuss a space with the team.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/contact/showrooms"><img src="assets/feature-11.jpg" width="100%" alt="11. Visit Showrooms - Find E GO locations in Ulu Tiram and Kota Tinggi." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/contact/showrooms">Visit Showrooms ↗</a></strong><br/><sub>Find E GO locations in Ulu Tiram and Kota Tinggi.</sub></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/about"><img src="assets/feature-12.jpg" width="100%" alt="12. About E GO - Meet the brand and learn its approach to design and delivery." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/about">About E GO ↗</a></strong><br/><sub>Meet the brand and learn its approach to design and delivery.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/faq"><img src="assets/feature-13.jpg" width="100%" alt="13. Frequently Asked - Find answers about service scope, timelines and budgets." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/faq">Frequently Asked ↗</a></strong><br/><sub>Find answers about service scope, timelines and budgets.</sub></td>
+    <td width="50%" valign="top"><a href="https://egofurniture.ego-ykwong077.workers.dev/contact"><img src="assets/feature-14.jpg" width="100%" alt="14. Contact E GO - Connect with the team and take the next step." /></a><br/><strong><a href="https://egofurniture.ego-ykwong077.workers.dev/contact">Contact E GO ↗</a></strong><br/><sub>Connect with the team and take the next step.</sub></td>
   </tr>
 </table>
 
-### A multilingual experience
+### From discovery to a real project
 
-The website is designed for English, Malay and Chinese-speaking customers, with language switching that keeps the experience within the same visual identity.
+<img src="assets/journey.jpg" width="100%" alt="Discover, explore, personalise, plan and connect: the E GO customer journey" />
 
-## 04 / Technical Approach
+Visitors can begin wherever they feel comfortable: browse an original design, explore real showroom photographs, experiment with a floor plan, choose material colours, or share requirements. Each route brings them closer to an informed design conversation.
 
-The project combines a customer-facing presentation layer and a separate administrative editing environment. The design prioritizes a consistent visual experience for visitors while allowing content and media to evolve over time.
+**More from the website:** [Home](https://egofurniture.ego-ykwong077.workers.dev/) · [Before & After on the homepage](https://egofurniture.ego-ykwong077.workers.dev/) · [Careers](https://egofurniture.ego-ykwong077.workers.dev/careers) · [Privacy](https://egofurniture.ego-ykwong077.workers.dev/privacy) · [Terms](https://egofurniture.ego-ykwong077.workers.dev/terms) · [Cookie Notice](https://egofurniture.ego-ykwong077.workers.dev/cookie-notice)
+
+<a href="https://egofurniture.ego-ykwong077.workers.dev/"><img src="assets/visit.jpg" width="100%" alt="Enter the E GO live website" /></a>
+
+<img src="assets/gold-shimmer.gif" width="100%" alt="Decorative animated gold divider" />
+
+## 02 / My Design Philosophy
+
+<img src="assets/chapter-02.jpg" width="100%" alt="Chapter 02: The Design Philosophy" />
+
+> **I wanted to build more than a website. I wanted to create a digital experience that feels like walking into a thoughtfully designed home.**
+
+### The idea that started everything
+
+When people start planning their homes, they are often overwhelmed by possibilities: layouts, materials, colours, storage, furniture, cost and the uncertainty of what happens next. I wanted E GO’s website to make those choices easier to understand. My aim was to turn the online experience into the first step of a design consultation, not just a static online brochure.
+
+I approached the website as a bridge between **visual inspiration and practical decision-making**. A visitor should be able to see possibilities, discover their preferences, understand how materials work together and connect with the design team when they are ready.
+
+<img src="assets/manifesto.jpg" width="100%" alt="Design for people. Build with purpose." />
+
+### The visual language — architectural luxury
+
+<img src="assets/palette.jpg" width="100%" alt="The original E GO website colours: obsidian, charcoal, graphite, warm ivory, champagne and stone" />
+
+My visual direction is rooted in the atmosphere of modern interiors. I use deep black and charcoal for depth, warm ivory for clarity, muted champagne gold for emphasis, and stone tones for balance. Large serif headlines provide an editorial character, while clean supporting typography makes the information approachable. Generous spacing, carefully placed imagery and controlled motion create a sense of entering a curated showroom.
+
+### The decisions behind the design
+
+| Design principle | How I translate it into the website |
+| :--- | :--- |
+| **01 — Human-first thinking** | Begin with how people live, what they need and the space they have, not a product catalogue alone. |
+| **02 — Luxury with purpose** | Let colour, composition, typography and image hierarchy establish quality without sacrificing usability. |
+| **03 — Interactive discovery** | Give visitors tools to explore layouts, compare finishes and articulate their interior style before committing. |
+| **04 — Trust through clarity** | Keep original design concepts and real showroom photography distinct; explain the process and budget factors in accessible language. |
+| **05 — Inclusive experience** | Support English, Malay and Chinese with a consistent brand identity. |
+| **06 — A website built to evolve** | Separate the public experience from content management, so images, copy and project information can be updated without rebuilding the entire site. |
+
+### Engineering meets design
+
+I wanted the system behind the visuals to be as thoughtful as the visuals themselves. HTML provides the structure, CSS establishes the responsive design language, JavaScript powers interaction and localisation, and Cloudflare supports the deployment. I designed the administrative and public-facing experiences as separate responsibilities, with editing, preview and controlled publishing intended to keep updates manageable.
 
 ```mermaid
 flowchart LR
-    A[Private content editor] --> B[Review and preview]
-    B --> C[Controlled publishing]
-    C --> D[Customer-facing website]
-    D --> E[Explore and connect]
+    A["Content & media"] --> B["Private editing and review"]
+    B --> C["Controlled publication"]
+    C --> D["Public E GO website"]
+    D --> E["Customer discovery"]
     classDef ego fill:#151515,stroke:#B0A48C,color:#F2F0EC;
     class A,B,C,D,E ego;
 ```
 
-*Conceptual publishing workflow; the diagram describes the intended separation of responsibilities rather than a live deployment guarantee.*
+*Conceptual content workflow; it describes the intended system design, not a guarantee that every production operation has been verified.*
 
-| Technology / approach | Role |
-| :--- | :--- |
-| **HTML** | Semantic page structure and content organization |
-| **CSS** | Responsive layouts, custom typography, colour system and visual transitions |
-| **JavaScript** | Interactive galleries, design tools, localization and content-editing behaviour |
-| **Cloudflare Workers** | Cloud deployment and separation of public and management environments |
-| **Content management** | Editing, previewing and controlled publication of website content |
+### What I hope this project communicates
 
-### What this project demonstrates
+To me, successful digital design is not measured by how many visual effects or features a website contains. It is measured by how naturally those details work together. I want each interaction to feel intentional, every page to share the same identity, and every tool to help visitors make a more confident decision about their home.
 
-- Translating an interior-design identity into a cohesive digital design system.
-- Designing customer journeys around real decisions rather than isolated pages.
-- Combining interactive visual tools with practical service information.
-- Structuring a multilingual website with consistent content and presentation.
-- Thinking about long-term maintenance, administrative workflows and public/private separation.
+**My goal is to make technology feel human, design feel accessible, and the journey from an idea to a real space feel effortless.**
 
-## 05 / Repository Scope
-
-This repository is a **public project showcase**, intended to communicate the design, experience and technical approach of E GO. It does not expose the production management interface, private credentials, customer records, unpublished content, or deployment secrets.
-
-The visual assets in this README are custom editorial illustrations inspired by the website's source palette and design language. They are not screenshots of the live website.
-
-<img src="assets/gold-divider.gif" width="100%" alt="" />
+<img src="assets/gold-shimmer.gif" width="100%" alt="Decorative animated gold divider" />
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Good design begins with understanding. Design for people. Build with purpose." />
-  <br />
-  <sub>E GO — Furniture &amp; Interior Design &nbsp; / &nbsp; Digital Project Showcase</sub>
+<a href="https://egofurniture.ego-ykwong077.workers.dev/"><img src="assets/visit.jpg" width="100%" alt="Visit the live E GO website" /></a>
+
+**E GO — Furniture & Interior Design**
+
+`DESIGN WITH INTENTION` &nbsp; / &nbsp; `BUILD WITH PURPOSE`
+
+<sub>Public project showcase. The README artwork includes AI-generated interior concept imagery and custom illustrations; these are not actual E GO project photographs or screenshots. Visit the live portfolio and showroom for actual site content. Production management tools, private data and credentials are excluded.</sub>
 </div>
